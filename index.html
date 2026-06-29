@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Anta Dieng | Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1c1c1c, #000);
+}
+
+h1 {
+  font-size: 45px;
+  color: gold;
+}
+
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background: #222;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: gold;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Anta Dieng</h1>
+  <p>Future Full Stack Developer 🚀</p>
+  <button onclick="showInfo()">Voir mon parcours</button>
+</header>
+
+<section>
+
+<div class="card">
+<h2>À propos de moi</h2>
+<p id="info" class="hidden">
+Je suis une développeuse débutante passionnée par la création de sites modernes.
+Mon objectif est de devenir Full Stack Developer.
+</p>
+</div>
+
+<div class="card">
+<h2>Ce que j’ai appris</h2>
+<ul>
+<li>HTML ✔</li>
+<li>CSS ✔</li>
+<li>JavaScript ✔ (début)</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Projet</h2>
+<p>NOUR CARE HAIR 💎 (e-commerce cheveux africains)</p>
+</div>
+
+<div class="card">
+<h2>Objectif</h2>
+<p>Devenir Full Stack Developer et créer des vrais business en ligne.</p>
+</div>
+
+</section>
+
+<script>
+function showInfo() {
+  document.getElementById("info").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
